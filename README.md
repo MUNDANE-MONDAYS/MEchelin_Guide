@@ -1,4 +1,4 @@
-# 🍕 MEchelin Guide [100% API LEAK FREE]
+# 🍕 MEchelin Guide
 
 > **Discover hidden gems, not tourist traps.**
 
